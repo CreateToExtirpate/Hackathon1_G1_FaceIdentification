@@ -2,9 +2,38 @@
 <html>
 <head>
     <title>Real-time Object Detection</title>
+    <style>
+        body {
+            /* 1. Turn body into a flex container */
+            display: flex;
+            
+            /* 2. Stack elements vertically (h1 top, img bottom) */
+            flex-direction: column;
+            
+            /* 3. Center all items horizontally */
+            align-items: center;
+            
+            /* 4. Center items vertically if page fills height */
+            justify-content: center;
+            min-height: 100vh;
+            
+            /* Optional styling polish */
+            margin: 0;
+            background-color: #121212;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 8px; /* Optional rounded corners */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5); /* Optional drop shadow */
+        }
+    </style>
 </head>
 <body>
     <h1>Real-time Object Detection</h1>
-    <img src="{{ url_for('video_feed') }}" width="100%">
+    <img src="{{ url_for('video_feed') }}">
 </body>
-</html> 
+</html>

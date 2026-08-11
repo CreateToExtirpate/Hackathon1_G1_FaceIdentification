@@ -12,7 +12,7 @@ from PIL import Image
 
 detector = MTCNN() 
 model = YOLO('yolov8n.pt')
-loaded_model = load_model("person_classifier_model.h5")
+loaded_model = load_model("face_classifier_model.h5")
 
 def extract_face_from_image(frame):
   required_size=(128, 128)
